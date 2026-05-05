@@ -1,0 +1,166 @@
+{
+  "dataset": "dataset_homework.csv",
+  "rows": 312,
+  "results": {
+    "logistic_regression": {
+      "test": {
+        "report": {
+          "legitimate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 31.0
+          },
+          "phishing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 32.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 63.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 63.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ]
+      },
+      "full": {
+        "report": {
+          "legitimate": {
+            "precision": 0.9872611464968153,
+            "recall": 1.0,
+            "f1-score": 0.9935897435897436,
+            "support": 155.0
+          },
+          "phishing": {
+            "precision": 1.0,
+            "recall": 0.9872611464968153,
+            "f1-score": 0.9935897435897436,
+            "support": 157.0
+          },
+          "accuracy": 0.9935897435897436,
+          "macro avg": {
+            "precision": 0.9936305732484076,
+            "recall": 0.9936305732484076,
+            "f1-score": 0.9935897435897436,
+            "support": 312.0
+          },
+          "weighted avg": {
+            "precision": 0.9936714029070717,
+            "recall": 0.9935897435897436,
+            "f1-score": 0.9935897435897436,
+            "support": 312.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            155,
+            0
+          ],
+          [
+            2,
+            155
+          ]
+        ]
+      }
+    },
+    "random_forest": {
+      "test": {
+        "report": {
+          "legitimate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 31.0
+          },
+          "phishing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 32.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 63.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 63.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            31,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ]
+      },
+      "full": {
+        "report": {
+          "legitimate": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 155.0
+          },
+          "phishing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 157.0
+          },
+          "accuracy": 1.0,
+          "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 312.0
+          },
+          "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 312.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            155,
+            0
+          ],
+          [
+            0,
+            157
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,785 @@
+feature,importance
+http,0.12224490997208531
+action_count,0.09782399775304546
+urgency_count,0.0971626268348375
+phishing_word_density,0.06850254205837697
+account,0.048485280574312714
+verify,0.03607671194986127
+example,0.03394080441371911
+sensitive_count,0.025176022230665552
+uppercase_ratio,0.024466301057145746
+net,0.024020259595036123
+immediately,0.021854207098916268
+confirm,0.019086177947357483
+today,0.015056866616671155
+failure comply,0.013734050692163593
+login,0.013231037153772805
+char_count,0.009932863069662713
+account suspension,0.009770529708902393
+urgent,0.009040411028955652
+locked,0.008470022254135448
+urgent action,0.008359635424093667
+result,0.007955245287156186
+dear user,0.007660162712616423
+user,0.00740002787265139
+result account,0.007362676670461248
+word_count,0.007336849272554105
+ignore,0.007091921778427042
+click,0.006915292774097224
+dear,0.006870616316183018
+threat_count,0.006846755225181321
+comply,0.006696527155960422
+continue,0.006661041158303418
+workspace,0.006652152370673371
+questions,0.0060558543625201635
+ignore final,0.005947946890772938
+198,0.0058270030649563995
+required today,0.005627371104429105
+warning,0.005536117670702287
+rb gy,0.005181618316324191
+update,0.005066154058472347
+contact instructor,0.005065190686585828
+24 update,0.0049908904825969255
+safety,0.004742466628757975
+account locked,0.004278127779460668
+click continue,0.004059977661370933
+emotional_tone_count,0.004020045853063743
+review,0.003958675086655234
+comply result,0.0039174487739217275
+http rb,0.003913334249102725
+instructor,0.0037263219776780404
+user click,0.0037121634392546588
+gy checkaccess,0.003532115754976015
+final,0.0034414402381614155
+available,0.0031401877946031637
+checkaccess,0.003114004527237246
+24,0.00310639921253242
+contact,0.003077609095280931
+use,0.003065341485600018
+paypa1 security,0.0030038943874310946
+rb,0.002993585229877872
+paypa1,0.002968021838530213
+credentials http,0.0028720898705645835
+gy,0.0027508156120090695
+final warning,0.002682116733348376
+message planning,0.002475719447603164
+51 100,0.00246483616688155
+official,0.0024012982781751687
+portal review,0.0023333121292533287
+failure,0.0023063381947294875
+message,0.002098700940181009
+safety verify,0.001973893285526425
+today confirm,0.0019591458321003316
+http 198,0.0018944366953585739
+use official,0.0017673095532537541
+100 24,0.0017665898493272692
+needed,0.0017355109381190675
+account billing,0.0016997669049026445
+100,0.0016937462740030064
+example net,0.001624163785647832
+credentials,0.0016197921031892864
+usual,0.0015587677196115637
+team,0.001549954976328463
+immediate action,0.001547892979796184
+check,0.0015209108153099629
+http secure,0.0015054549171304818
+com login,0.001289514822745951
+document,0.001271583284974415
+sign,0.0011955452916175369
+planning,0.0011157594357859763
+security,0.0011104673797695933
+immediate,0.0010963487972141216
+information available,0.001086770253429322
+51,0.0010637196229224513
+http account,0.0010433542244720991
+auth com,0.0009823573370696215
+using,0.0009347412493106257
+secure,0.0009319012113301343
+address phone,0.0009109874148946018
+review release,0.0009084177372920818
+198 51,0.0008846863719915901
+travel reimbursement,0.0007878162005417858
+short,0.0007319392453637556
+service,0.0007220117966407369
+security example,0.000639606526632879
+learning,0.0006288173391939028
+executive meeting,0.000569780830636098
+information http,0.0005290282526326172
+phone,0.0005190987074567471
+mailbox quota,0.0005114009005648778
+confirm delivery,0.0004811124398351074
+course,0.00046518617781162483
+schedule,0.0004623024365149075
+review payroll,0.00044567906185680704
+quota verify,0.00043682676695842355
+invoice,0.0004293545996587057
+information,0.0004290237320585982
+pm,0.0004241836508026416
+phone number,0.0004109654236774916
+using credentials,0.0004075480199678629
+release using,0.00040703323981170105
+example auth,0.00039894268769929937
+acknowledge receipt,0.0003938469942591142
+http paypa1,0.00038786525173956814
+immediately http,0.00038520033463035927
+receipts,0.0003821207552062672
+delivered confirm,0.0003782206936780189
+verify account,0.0003713606654783128
+expires,0.00036413424490366604
+required,0.0003608502082160076
+lecture starts,0.00035673699210818236
+address,0.00034894255129320394
+closes,0.00034747832321625787
+password,0.0003424676786669415
+losing access,0.00034167558863946415
+account reset,0.0003332493943128185
+review example,0.0003192916045914082
+auth,0.00031551109030587436
+losing,0.0003069836645282616
+schedule changed,0.0003029696026875416
+lecture,0.0002902733239111294
+confirm employee,0.0002855622928256187
+secure systems,0.00028380402781612963
+suspended unless,0.0002790230178763115
+processed,0.0002736796468629874
+benefits,0.00026267120506604424
+waiting,0.00025770883883775885
+approval,0.00025359546280560315
+checkaccess ignore,0.0002510705799941415
+package delivered,0.00024411517899543085
+page,0.00023904136934383671
+payroll update,0.00023856916678516727
+pending confirm,0.00023291492675784218
+invited research,0.00022812141991828685
+details,0.00022381069196091358
+verify employee,0.00022343943483045338
+visit,0.00022131551204819248
+window,0.00021427298325329597
+00,0.00021319701059443867
+purposes,0.00018926885384102008
+service window,0.00017840953180052295
+acknowledge,0.00017699975996125588
+resources secure,0.00017690510167885591
+routine,0.00017520818161126386
+net confirm,0.00017137600140420324
+student services,0.0001654430925060639
+document http,0.0001640201215077807
+routine maintenance,0.00015681733175399595
+reimbursement pending,0.00015277016549293702
+billing check,0.00013865693788427146
+help desk,0.00013815442561205258
+quarantined review,0.0001373919333088444
+employee,0.00013249551065743162
+official portal,0.00012963915573833734
+expect short,0.0001293897483654269
+10,0.00012848030806973112
+receipt,0.0001271520982778885
+confirm failure,0.00011780068404490864
+account immediately,0.0001160534565826606
+reset password,0.00011471355180505176
+perform routine,9.853743091064616e-05
+sign http,9.826916353876579e-05
+executive,9.812403172572056e-05
+confirm institutional,9.792446592183515e-05
+secure document,9.775907969494182e-05
+review document,9.523913514118898e-05
+quota,9.46642820880035e-05
+activity,9.459535092771598e-05
+delivery address,7.981462212008463e-05
+meeting schedule,7.968271717078291e-05
+quarantined,7.968167172147231e-05
+document account,7.949883831451258e-05
+changed open,7.81907950628257e-05
+bank information,7.773144722286266e-05
+portal friday,7.716580681468057e-05
+14,7.683756941606867e-05
+institutional credentials,7.65003841295881e-05
+team perform,7.001575354454752e-05
+document quarantined,5.982375920538123e-05
+login failure,5.922366511944493e-05
+receipt ignore,5.899404184930045e-05
+receipt account,5.775670026877818e-05
+generic_greeting_count,5.582561692864392e-05
+update access,5.414724414477618e-05
+perform,5.143479503877114e-05
+reset,4.200945212672848e-05
+com,3.989387799742343e-05
+pending,3.960765914711081e-05
+open secure,3.960518848856327e-05
+thursday expect,3.953494201028052e-05
+billing,3.952353820258451e-05
+continue safety,3.827946412951616e-05
+secure portal,3.6486813919724874e-05
+meeting scheduled,2.4009603841536614e-05
+suspension,1.996286623296023e-05
+locked failure,1.9679789395028605e-05
+immediately failure,1.9246263528344764e-05
+action needed,1.8328885494999867e-05
+12 00,1.811060028862314e-05
+meeting,1.5418931761588143e-05
+portal,7.812880259053807e-06
+instructor questions,1.1541087476344838e-06
+action,7.745292637572494e-07
+number http,3.1752255188048497e-07
+open,1.1446939050562213e-07
+lab,5.773137306881162e-08
+services,5.562059435427748e-08
+open standard,4.6061175884588586e-08
+seminar,3.173811296016972e-08
+team weekly,1.898627061022354e-08
+document official,1.8075543111938947e-08
+slides,8.820696969531892e-09
+reimbursement,3.166640226359645e-09
+finance,2.2116185894023533e-09
+weekly,0.0
+workflows,0.0
+ip_url_count,0.0
+warning safety,0.0
+workspace use,0.0
+suspicious_domain_count,0.0
+url_shortener_count,0.0
+exclamation_count,0.0
+header_anomaly_count,0.0
+suspicious_url_path_count,0.0
+high_risk_tld_count,0.0
+financial_count,0.0
+14 00,0.0
+16,0.0
+16 00,0.0
+30,0.0
+workspace message,0.0
+00 message,0.0
+workflows friday,0.0
+workflows monday,0.0
+workflows thursday,0.0
+workflows tuesday,0.0
+workspace contact,0.0
+workspace immediate,0.0
+dr,0.0
+dr pappas,0.0
+forensics lecture,0.0
+form,0.0
+form pm,0.0
+friday,0.0
+friday 09,0.0
+friday 10,0.0
+friday 12,0.0
+friday 14,0.0
+friday 16,0.0
+example login,0.0
+expect,0.0
+expires hours,0.0
+extend,0.0
+extend office,0.0
+details http,0.0
+defense friday,0.0
+defense monday,0.0
+defense thursday,0.0
+defense tuesday,0.0
+defense wednesday,0.0
+delivered,0.0
+delivery,0.0
+desk,0.0
+desk need,0.0
+finance contact,0.0
+finance immediate,0.0
+finance information,0.0
+finance message,0.0
+finance use,0.0
+forensics,0.0
+forensics access,0.0
+course coordinator,0.0
+course workspace,0.0
+friday expect,0.0
+hello,0.0
+hello team,0.0
+help,0.0
+heraklion,0.0
+heraklion approved,0.0
+hours,0.0
+hours reset,0.0
+hours week,0.0
+hr,0.0
+hr portal,0.0
+cybersecurity,0.0
+cybersecurity analytics,0.0
+defense,0.0
+interruption urgent,0.0
+invited,0.0
+immediately account,0.0
+immediately dear,0.0
+immediately ignore,0.0
+immediately urgent,0.0
+immediately using,0.0
+confirm urgent,0.0
+continue account,0.0
+continue failure,0.0
+continue ignore,0.0
+continue urgent,0.0
+coordinator,0.0
+coordinator shared,0.0
+confirm dear,0.0
+confirm ignore,0.0
+confirm login,0.0
+confirm review,0.0
+confirm safety,0.0
+confirm sign,0.0
+confirm today,0.0
+institutional,0.0
+interruption,0.0
+interruption account,0.0
+interruption dear,0.0
+interruption failure,0.0
+interruption ignore,0.0
+interruption safety,0.0
+login safety,0.0
+invoice waiting,0.0
+lab slides,0.0
+lab timetable,0.0
+learning access,0.0
+learning lecture,0.0
+learning portal,0.0
+library,0.0
+library access,0.0
+library added,0.0
+library services,0.0
+confirm access,0.0
+confirm account,0.0
+confirm avoid,0.0
+confirm bank,0.0
+mailbox wednesday,0.0
+maintenance,0.0
+locked dear,0.0
+locked ignore,0.0
+locked safety,0.0
+locked urgent,0.0
+login access,0.0
+login account,0.0
+login avoid,0.0
+login dear,0.0
+login details,0.0
+login ignore,0.0
+login net,0.0
+login review,0.0
+models,0.0
+models friday,0.0
+models monday,0.0
+models thursday,0.0
+login sign,0.0
+login today,0.0
+login urgent,0.0
+machine,0.0
+machine learning,0.0
+mailbox,0.0
+mailbox account,0.0
+mailbox friday,0.0
+mailbox mailbox,0.0
+mailbox monday,0.0
+mailbox thursday,0.0
+monday 16,0.0
+monday expect,0.0
+need,0.0
+need support,0.0
+needed contact,0.0
+needed information,0.0
+needed message,0.0
+needed use,0.0
+maintenance campus,0.0
+maintenance document,0.0
+maintenance hr,0.0
+maintenance mailbox,0.0
+maintenance research,0.0
+maintenance student,0.0
+maintenance university,0.0
+closes today,0.0
+cloud,0.0
+cloud account,0.0
+cloud mailbox,0.0
+cloud monday,0.0
+cloud thursday,0.0
+cloud tuesday,0.0
+cloud wednesday,0.0
+models tuesday,0.0
+models wednesday,0.0
+monday,0.0
+monday 09,0.0
+monday 10,0.0
+monday 12,0.0
+monday 14,0.0
+page message,0.0
+net verify,0.0
+network,0.0
+network password,0.0
+new,0.0
+new digital,0.0
+new invoice,0.0
+normal,0.0
+normal portal,0.0
+notes,0.0
+notes attached,0.0
+number,0.0
+office,0.0
+00 room,0.0
+00 use,0.0
+detected,0.0
+detected unusual,0.0
+digital,0.0
+digital forensics,0.0
+digital library,0.0
+digital resources,0.0
+document dear,0.0
+document failure,0.0
+document ignore,0.0
+document repository,0.0
+document safety,0.0
+document urgent,0.0
+office hours,0.0
+class page,0.0
+patras,0.0
+patras approved,0.0
+payroll,0.0
+office shared,0.0
+official workspace,0.0
+online,0.0
+online slides,0.0
+package,0.0
+page contact,0.0
+page immediate,0.0
+page information,0.0
+checkaccess access,0.0
+checkaccess account,0.0
+checkaccess avoid,0.0
+checkaccess dear,0.0
+checkaccess failure,0.0
+checkaccess review,0.0
+checkaccess safety,0.0
+checkaccess sign,0.0
+checkaccess today,0.0
+checkaccess urgent,0.0
+class,0.0
+page use,0.0
+pappas,0.0
+pappas shared,0.0
+password expires,0.0
+password http,0.0
+processing,0.0
+processing contact,0.0
+phishing,0.0
+phishing defense,0.0
+planning purposes,0.0
+pm today,0.0
+portal account,0.0
+portal contact,0.0
+portal details,0.0
+portal immediate,0.0
+portal information,0.0
+portal mailbox,0.0
+changed updated,0.0
+check example,0.0
+questions finance,0.0
+questions immediate,0.0
+questions information,0.0
+questions message,0.0
+portal message,0.0
+portal monday,0.0
+portal thursday,0.0
+portal tuesday,0.0
+portal use,0.0
+portal usual,0.0
+portal wednesday,0.0
+posted,0.0
+posted learning,0.0
+privacy,0.0
+privacy engineering,0.0
+processed action,0.0
+benefits enrollment,0.0
+calendar,0.0
+calendar class,0.0
+campus,0.0
+campus vpn,0.0
+changed,0.0
+processing immediate,0.0
+processing information,0.0
+processing message,0.0
+processing use,0.0
+purposes contact,0.0
+purposes immediate,0.0
+purposes information,0.0
+purposes use,0.0
+questions use,0.0
+receipt dear,0.0
+receipt failure,0.0
+receipt safety,0.0
+receipt urgent,0.0
+receipts reimbursement,0.0
+records,0.0
+records account,0.0
+avoid interruption,0.0
+avoid losing,0.0
+b05,0.0
+b05 slides,0.0
+bank,0.0
+request patras,0.0
+request thessaloniki,0.0
+records friday,0.0
+records mailbox,0.0
+records monday,0.0
+records thursday,0.0
+records tuesday,0.0
+records wednesday,0.0
+30 information,0.0
+reimbursement processing,0.0
+release,0.0
+reminder,0.0
+reminder applied,0.0
+reminder cybersecurity,0.0
+reminder digital,0.0
+reminder machine,0.0
+resources applied,0.0
+resources cybersecurity,0.0
+resources digital,0.0
+resources machine,0.0
+reminder secure,0.0
+repository,0.0
+repository account,0.0
+repository friday,0.0
+repository mailbox,0.0
+repository monday,0.0
+repository thursday,0.0
+repository tuesday,0.0
+repository wednesday,0.0
+request,0.0
+request athens,0.0
+request heraklion,0.0
+attached immediate,0.0
+attached information,0.0
+attached message,0.0
+attached use,0.0
+available course,0.0
+avoid,0.0
+required unless,0.0
+requires,0.0
+requires verification,0.0
+research,0.0
+research cloud,0.0
+research office,0.0
+research seminar,0.0
+reset immediately,0.0
+resources,0.0
+scheduled tuesday,0.0
+scheduled wednesday,0.0
+room,0.0
+room a12,0.0
+room b05,0.0
+room lab,0.0
+room online,0.0
+room seminar,0.0
+room slides,0.0
+approval sign,0.0
+approved,0.0
+approved receipts,0.0
+athens,0.0
+athens approved,0.0
+attached,0.0
+attached contact,0.0
+ai access,0.0
+ai lecture,0.0
+ai safety,0.0
+analytics,0.0
+analytics access,0.0
+analytics lecture,0.0
+applied,0.0
+applied ai,0.0
+safety friday,0.0
+safety thursday,0.0
+safety tuesday,0.0
+safety wednesday,0.0
+scheduled,0.0
+scheduled friday,0.0
+scheduled monday,0.0
+scheduled thursday,0.0
+30 message,0.0
+seminar ai,0.0
+seminar phishing,0.0
+seminar privacy,0.0
+seminar room,0.0
+seminar soc,0.0
+seminar transformer,0.0
+30 room,0.0
+services extend,0.0
+services shared,0.0
+added,0.0
+added new,0.0
+agenda,0.0
+agenda notes,0.0
+ai,0.0
+support use,0.0
+suspended,0.0
+shared,0.0
+shared document,0.0
+short service,0.0
+sign acknowledge,0.0
+30 use,0.0
+slides posted,0.0
+soc,0.0
+soc workflows,0.0
+standard,0.0
+standard team,0.0
+starts,0.0
+starts 09,0.0
+starts 10,0.0
+warning urgent,0.0
+thessaloniki,0.0
+thessaloniki approved,0.0
+thursday,0.0
+thursday 09,0.0
+starts 12,0.0
+starts 14,0.0
+starts 16,0.0
+student,0.0
+student records,0.0
+support,0.0
+support contact,0.0
+support immediate,0.0
+support information,0.0
+support message,0.0
+support shared,0.0
+today dear,0.0
+today failure,0.0
+today ignore,0.0
+today safety,0.0
+today urgent,0.0
+today verify,0.0
+suspension account,0.0
+suspension dear,0.0
+suspension ignore,0.0
+suspension safety,0.0
+suspension urgent,0.0
+systems,0.0
+systems access,0.0
+systems lecture,0.0
+team portal,0.0
+tuesday 12,0.0
+tuesday 14,0.0
+tuesday 16,0.0
+tuesday expect,0.0
+university,0.0
+university portal,0.0
+unless,0.0
+unless confirm,0.0
+thursday 10,0.0
+thursday 12,0.0
+thursday 14,0.0
+thursday 16,0.0
+timetable,0.0
+timetable changed,0.0
+today account,0.0
+update dear,0.0
+update failure,0.0
+update form,0.0
+update ignore,0.0
+update review,0.0
+update safety,0.0
+update sign,0.0
+update today,0.0
+update urgent,0.0
+transformer,0.0
+transformer models,0.0
+travel,0.0
+travel request,0.0
+tuesday,0.0
+tuesday 09,0.0
+tuesday 10,0.0
+wednesday,0.0
+wednesday 09,0.0
+action required,0.0
+activity campus,0.0
+activity document,0.0
+activity hr,0.0
+activity mailbox,0.0
+activity research,0.0
+activity student,0.0
+activity university,0.0
+unless questions,0.0
+unusual,0.0
+unusual activity,0.0
+update account,0.0
+update avoid,0.0
+access account,0.0
+access dear,0.0
+access failure,0.0
+access ignore,0.0
+access normal,0.0
+access safety,0.0
+access suspended,0.0
+access urgent,0.0
+updated,0.0
+updated calendar,0.0
+using http,0.0
+usual contact,0.0
+usual immediate,0.0
+usual information,0.0
+usual message,0.0
+account requires,0.0
+verification,0.0
+verification today,0.0
+verify access,0.0
+verify avoid,0.0
+verify dear,0.0
+verify failure,0.0
+verify ignore,0.0
+verify immediately,0.0
+verify review,0.0
+verify safety,0.0
+verify sign,0.0
+verify today,0.0
+verify urgent,0.0
+a12,0.0
+a12 slides,0.0
+access,0.0
+window contact,0.0
+window immediate,0.0
+window information,0.0
+visit help,0.0
+vpn,0.0
+vpn account,0.0
+vpn friday,0.0
+vpn mailbox,0.0
+vpn monday,0.0
+vpn thursday,0.0
+vpn tuesday,0.0
+waiting approval,0.0
+warning account,0.0
+warning dear,0.0
+warning failure,0.0
+wednesday 14,0.0
+wednesday 16,0.0
+wednesday expect,0.0
+week,0.0
+week visit,0.0
+30 agenda,0.0
+30 contact,0.0
+09,0.0
+09 00,0.0
+10 30,0.0
+12,0.0
+wednesday 10,0.0
+window message,0.0
+window use,0.0
+workspace open,0.0
+wednesday 12,0.0
+weekly meeting,0.0
+employee information,0.0
+employee portal,0.0
+engineering,0.0
+engineering friday,0.0
+engineering monday,0.0
+engineering thursday,0.0
+engineering wednesday,0.0
+enrollment,0.0
+enrollment closes,0.0
+00 agenda,0.0
+00 contact,0.0
+00 immediate,0.0
+00 information,0.0
+url_count,0.0

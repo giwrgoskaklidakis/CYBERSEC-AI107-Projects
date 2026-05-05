@@ -1,0 +1,26 @@
+timestamp,filename,prediction,risk_score,model_probability,cue_count,header_anomaly_count,triggered_cues
+2026-04-22T22:12:53Z,phishing_example.eml,Likely phishing,0.8436,0.77,10,3,Urgency language detected; Action-oriented request detected; Threat or punishment language detected; Generic greeting detected; Potential spoofed or suspicious domain detected; Impersonation of a trusted organisation or service detected; Suspicious action keyword found in URL path; From address uses a free email provider; Reply-To domain differs from From domain; Return-Path domain differs from From domain
+2026-04-22T22:14:32Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-22T22:16:19Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-22T22:18:15Z,phishing_example.eml,Likely phishing,0.8436,0.77,10,3,Urgency language detected; Action-oriented request detected; Threat or punishment language detected; Generic greeting detected; Potential spoofed or suspicious domain detected; Impersonation of a trusted organisation or service detected; Suspicious action keyword found in URL path; From address uses a free email provider; Reply-To domain differs from From domain; Return-Path domain differs from From domain
+2026-04-22T22:18:28Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-22T22:20:28Z,phishing_example.eml,Likely phishing,0.8436,0.77,10,3,Urgency language detected; Action-oriented request detected; Threat or punishment language detected; Generic greeting detected; Potential spoofed or suspicious domain detected; Impersonation of a trusted organisation or service detected; Suspicious action keyword found in URL path; From address uses a free email provider; Reply-To domain differs from From domain; Return-Path domain differs from From domain
+2026-04-22T22:21:10Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-22T22:51:44Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-22T22:51:56Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-22T22:52:59Z,legitimate_case_study.html,Likely legitimate,0.2604,0.35,1,0,Urgency language detected
+2026-04-22T22:53:44Z,phishing_example.eml,Likely phishing,0.8436,0.77,10,3,Urgency language detected; Action-oriented request detected; Threat or punishment language detected; Generic greeting detected; Potential spoofed or suspicious domain detected; Impersonation of a trusted organisation or service detected; Suspicious action keyword found in URL path; From address uses a free email provider; Reply-To domain differs from From domain; Return-Path domain differs from From domain
+2026-04-22T22:54:50Z,legitimate_case_study.html,Likely legitimate,0.2604,0.35,1,0,Urgency language detected
+2026-04-22T23:12:27Z,adversarial-example-1.html,Likely legitimate,0.4155,0.42,3,0,Action-oriented request detected; Generic greeting detected; Impersonation of a trusted organisation or service detected
+2026-04-22T23:17:09Z,adversarial-example-2.html,Suspicious / needs review,0.5,0.49,3,0,Action-oriented request detected; Generic greeting detected; IP-based URL detected
+2026-04-30T05:49:52Z,adversarial-example-3.html,Likely legitimate,0.1428,0.21,0,0,
+2026-04-30T05:50:43Z,adversarial-example-4.html,Likely legitimate,0.1332,0.13,2,0,Generic greeting detected; Suspicious action keyword found in URL path
+2026-04-30T05:51:19Z,adversarial-example-5.html,Likely legitimate,0.0408,0.06,0,0,
+2026-04-30T08:43:48Z,phishing_1.html,Suspicious / needs review,0.48,0.64,2,0,Action-oriented request detected; Threat or punishment language detected
+2026-04-30T08:45:13Z,hard_phishing_polite.html,Suspicious / needs review,0.5104,0.6,4,0,Urgency language detected; Action-oriented request detected; Generic greeting detected; Suspicious action keyword found in URL path
+2026-04-30T08:51:31Z,phishing_1.html,Suspicious / needs review,0.48,0.64,2,0,Action-oriented request detected; Threat or punishment language detected
+2026-04-30T08:51:42Z,phishing_1.html,Suspicious / needs review,0.48,0.64,2,0,Action-oriented request detected; Threat or punishment language detected
+2026-04-30T08:51:54Z,phishing_1.html,Suspicious / needs review,0.48,0.64,2,0,Action-oriented request detected; Threat or punishment language detected
+2026-04-30T08:52:56Z,legitimate_case_study.html,Likely legitimate,0.2732,0.35,1,0,Urgency language detected
+2026-04-30T08:54:02Z,phishing_example.eml,Likely phishing,0.8436,0.77,10,3,Urgency language detected; Action-oriented request detected; Threat or punishment language detected; Generic greeting detected; Potential spoofed or suspicious domain detected; Impersonation of a trusted organisation or service detected; Suspicious action keyword found in URL path; From address uses a free email provider; Reply-To domain differs from From domain; Return-Path domain differs from From domain
+2026-04-30T08:55:10Z,hard_phishing_polite.html,Suspicious / needs review,0.5104,0.6,4,0,Urgency language detected; Action-oriented request detected; Generic greeting detected; Suspicious action keyword found in URL path
